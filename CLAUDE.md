@@ -15,7 +15,7 @@ accepted one.
   `@wal/config/eslint`, Prettier), types (zod)
 - TypeScript 6, strict. Do not upgrade to TS 7: typescript-eslint doesn't
   support it.
-- Node 26 via fnm (`.node-version`)
+- Node 26 via fnm (`.node-version` is the only version file; no `.nvmrc`)
 - Postgres 18 in Docker (`infra/docker-compose.yml`)
 
 ## Commands
@@ -40,11 +40,11 @@ accepted one.
 ## Windows environment
 
 - Native Windows (not WSL), PowerShell, Cursor.
+- Node and pnpm come from fnm's default (`aliases\default` on the user
+  PATH), so they work in Claude Code without any `fnm env` setup.
 - Use `where.exe`, not `where`.
 - Never create files with PowerShell `echo` or `>` (writes UTF-16). Use file
   editing tools.
-- Git hooks need fnm's PATH to find pnpm. Run git from a terminal where fnm
-  is active.
 
 ## How to work with me
 
@@ -55,5 +55,8 @@ I'm a recent CS grad learning these tools.
   and what it does for the project. Assume no prior knowledge.
 - Give a time estimate for each step.
 - Look up current versions and docs instead of relying on memory.
+- You may run commands (`pnpm install`, builds, lint, typecheck) after I
+  approve them, and fix the errors you find.
+- Never commit or push. I review the changes and commit and push myself
+  from Cursor's Terminal tab.
 - End each step with a checklist: every change made and what it's for.
-- Don't commit or push unless I ask. I review diffs first.
