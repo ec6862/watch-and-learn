@@ -1,7 +1,10 @@
 node_modules/
 dist/
+out/
 .next/
 .turbo/
 *.log
 .env*
 !.env.example
+.specstory
+.cursorindexingignore

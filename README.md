@@ -173,6 +173,14 @@ cp .env.example .env     # on Windows PowerShell: Copy-Item .env.example .env
 pnpm db:up               # starts Postgres and waits until it's healthy
 ```
 
+To run the desktop overlay, download the Electron binary once (`pnpm install`
+doesn't fetch it), then start the app:
+
+```bash
+pnpm --filter @wal/desktop exec install-electron   # one-time, ~150 MB
+pnpm --filter @wal/desktop dev
+```
+
 ### Scripts
 
 | Command                | What it does                                     |
