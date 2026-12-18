@@ -9,7 +9,8 @@ playing on your computer. Click a word you don't know and it's saved to your
 word bank. When you're done, the web app gives you each word's pinyin, a definition, and example sentences, and (soon) turns them into
 spaced-repetition flashcards on web and mobile. Chinese is the first language.
 
-> **Status:** early development (Phase 0 of 10: foundations). See the
+> **Status:** early development. Phase 0 (foundations) is complete and Phase 1
+> (audio capture spike) is in progress. See the
 > [roadmap](#roadmap) for what exists today and what's planned.
 
 ## Why I built this
@@ -166,7 +167,7 @@ watch-and-learn/
 ### Setup
 
 ```bash
-git clone https://github.com/YOUR-GITHUB-USERNAME/watch-and-learn.git
+git clone https://github.com/ec6862/watch-and-learn.git
 cd watch-and-learn
 pnpm install
 cp .env.example .env     # on Windows PowerShell: Copy-Item .env.example .env
