@@ -15,3 +15,4 @@ that supersedes the old one.
 | [0003](0003-electron-for-the-desktop-overlay.md)                  | Electron for the desktop overlay                  | Accepted |
 | [0004](0004-chinese-word-segmentation-and-dictionary-lookup.md)   | Chinese word segmentation and dictionary lookup   | Accepted |
 | [0005](0005-desktop-app-builds-as-commonjs.md)                    | Desktop app builds as CommonJS                    | Accepted |
+| [0006](0006-test-audio-fixtures.md)                               | Test audio fixtures                               | Accepted |

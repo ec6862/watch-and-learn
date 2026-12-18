@@ -20,6 +20,8 @@ The full plan is in [roadmap.md](roadmap.md).
       Actions CI, Postgres 18 via `pnpm db:up`, README, ADRs 0001–0004,
       architecture diagrams
 - [x] Desktop app scaffold with the caption bar running; ADR 0005
+- [x] ADR 0006: test audio fixtures (committed clips are self-recorded or
+      openly licensed; real-show clips stay local)
 
 ## In progress: Phase 1
 
@@ -27,7 +29,10 @@ The full plan is in [roadmap.md](roadmap.md).
 - [ ] System audio capture (loopback)
 - [ ] AudioWorklet downsampling to 16 kHz mono PCM16
 - [ ] Live volume meter
-- [ ] Save a 60-second WAV test fixture
+- [ ] Save a 60-second capture locally to check it sounds right (in
+      `fixtures/audio/local/`, not committed)
+- [ ] Record a committed test fixture (self-recorded or openly licensed) with
+      its `.expected.txt`
 - [ ] Exit check: play a Chinese video, the meter moves, the WAV plays back
 
 ## Open questions
