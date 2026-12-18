@@ -10,7 +10,7 @@ accepted one.
 
 - pnpm 12 workspaces + Turborepo; package scope `@wal/`
 - apps/: desktop (Electron + electron-vite + React), api (NestJS),
-  web (Next.js), mobile (Expo, review only). Desktop is being started now.
+  web (Next.js), mobile (Expo, review only).
 - packages/: config (strict tsconfig base, ESLint preset
   `@wal/config/eslint`, Prettier), types (zod)
 - TypeScript 6, strict. Do not upgrade to TS 7: typescript-eslint doesn't
@@ -46,6 +46,12 @@ accepted one.
 - Never create files with PowerShell `echo` or `>` (writes UTF-16). Use file
   editing tools.
 
+## Gotchas
+
+- After a fresh install, run `pnpm --filter @wal/desktop exec install-electron`
+  (`pnpm install` doesn't download the Electron binary).
+- Keep `.specstory/` out of git. It is listed in `.gitignore`; don't remove it.
+
 ## How to work with me
 
 I'm a recent CS grad learning these tools.
@@ -59,4 +65,10 @@ I'm a recent CS grad learning these tools.
   approve them, and fix the errors you find.
 - Never commit or push. I review the changes and commit and push myself
   from Cursor's Terminal tab.
-- End each step with a checklist: every change made and what it's for.
+- End each step with a checklist: every change made and what it's for. Mark
+  each item "verified" (with the command and its result) or "not verified"
+  (with why).
+- At the end of each session, update docs/status.md (last step done, next
+  step, open questions, new gotchas). Don't commit it; I'll review and commit.
+- If a change alters the plan, also update docs/roadmap.md and add a row to
+  its "Changes to the plan" table.
